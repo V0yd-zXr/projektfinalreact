@@ -1,0 +1,35 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="400" height="300" fill="#f0f4ff"/>
+  
+  <!-- Eoraptor illustration -->
+  <g id="eoraptor-card">
+    <!-- Ground -->
+    <rect y="220" width="400" height="80" fill="#90EE90"/>
+    
+    <!-- Body -->
+    <ellipse cx="200" cy="180" rx="60" ry="35" fill="#8B4513"/>
+    
+    <!-- Head -->
+    <circle cx="280" cy="160" r="30" fill="#A0522D"/>
+    
+    <!-- Eye -->
+    <circle cx="295" cy="150" r="5" fill="#FFD700"/>
+    <circle cx="298" cy="148" r="2" fill="#000"/>
+    
+    <!-- Teeth -->
+    <line x1="285" y1="175" x2="275" y2="185" stroke="#FFF" stroke-width="2"/>
+    <line x1="295" y1="175" x2="305" y2="185" stroke="#FFF" stroke-width="2"/>
+    
+    <!-- Tail -->
+    <path d="M 140 190 Q 80 180 60 150" stroke="#8B4513" stroke-width="15" fill="none" stroke-linecap="round"/>
+    
+    <!-- Front legs -->
+    <line x1="270" y1="210" x2="260" y2="250" stroke="#704214" stroke-width="12" stroke-linecap="round"/>
+    <line x1="290" y1="215" x2="285" y2="255" stroke="#704214" stroke-width="12" stroke-linecap="round"/>
+    
+    <!-- Back legs -->
+    <line x1="180" y1="215" x2="170" y2="265" stroke="#704214" stroke-width="14" stroke-linecap="round"/>
+    <line x1="200" y1="215" x2="210" y2="265" stroke="#704214" stroke-width="14" stroke-linecap="round"/>
+  </g>
+</svg>

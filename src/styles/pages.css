@@ -1,0 +1,463 @@
+.page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Home Page */
+.home-page {
+  padding: 40px 20px;
+}
+
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 10px;
+  color: white;
+  margin-bottom: 40px;
+}
+
+.hero h1 {
+  font-size: 3.5rem;
+  margin: 0 0 10px 0;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.subtitle {
+  font-size: 1.5rem;
+  margin: 0;
+  opacity: 0.95;
+}
+
+.intro-section {
+  background: #f8f9ff;
+  padding: 30px;
+  border-radius: 8px;
+  margin-bottom: 40px;
+  border-left: 4px solid #667eea;
+}
+
+.intro-section h2 {
+  color: #333;
+  margin-top: 0;
+}
+
+.intro-section p {
+  color: #666;
+  line-height: 1.8;
+  font-size: 1.05rem;
+}
+
+.periods-overview {
+  margin-bottom: 40px;
+}
+
+.periods-overview h2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 30px;
+  font-size: 2rem;
+}
+
+.period-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  margin-bottom: 30px;
+}
+
+.period-card {
+  padding: 25px;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.period-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+}
+
+.period-card h3 {
+  margin-top: 0;
+  font-size: 1.5rem;
+}
+
+.period-dates {
+  font-weight: bold;
+  margin: 5px 0 15px 0;
+  opacity: 0.9;
+  font-size: 0.9rem;
+}
+
+.period-card p {
+  margin: 0;
+  line-height: 1.6;
+}
+
+.period-card.triassic {
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+}
+
+.period-card.jurassic {
+  background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+}
+
+.period-card.cretaceous {
+  background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+}
+
+.facts-section {
+  background: #fff3cd;
+  padding: 30px;
+  border-radius: 8px;
+  border-left: 4px solid #ffc107;
+}
+
+.facts-section h2 {
+  color: #856404;
+  margin-top: 0;
+}
+
+.facts-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.facts-list li {
+  padding: 12px 0;
+  color: #856404;
+  font-size: 1.05rem;
+  border-bottom: 1px solid rgba(255, 193, 7, 0.3);
+  line-height: 1.6;
+}
+
+.facts-list li:last-child {
+  border-bottom: none;
+}
+
+/* Page Headers */
+.page-header {
+  text-align: center;
+  padding: 40px 20px 30px;
+  border-bottom: 3px solid #667eea;
+  margin-bottom: 40px;
+}
+
+.page-header h1 {
+  font-size: 2.8rem;
+  margin: 0 0 10px 0;
+  color: #333;
+}
+
+.page-header .period-dates {
+  font-size: 1.2rem;
+  color: #667eea;
+  margin: 0;
+}
+
+/* Period Intro */
+.period-intro {
+  background: linear-gradient(135deg, #f5f7ff 0%, #f0f4ff 100%);
+  padding: 30px;
+  border-radius: 8px;
+  margin-bottom: 40px;
+  border-left: 4px solid #667eea;
+}
+
+.period-intro h2 {
+  color: #333;
+  margin-top: 0;
+  font-size: 1.8rem;
+}
+
+.period-intro p {
+  color: #555;
+  line-height: 1.8;
+  font-size: 1.05rem;
+  margin: 0;
+}
+
+/* Characteristics */
+.period-details {
+  margin-bottom: 40px;
+}
+
+.period-details h2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 30px;
+  font-size: 2rem;
+}
+
+.characteristics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.char-item {
+  background: #f8f9fa;
+  padding: 25px;
+  border-radius: 8px;
+  border-top: 4px solid #667eea;
+  transition: transform 0.3s ease;
+}
+
+.char-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.char-item h3 {
+  color: #667eea;
+  margin-top: 0;
+  font-size: 1.3rem;
+}
+
+.char-item p {
+  color: #666;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Dinosaurs Section */
+.dinosaurs-section {
+  margin-bottom: 40px;
+}
+
+.dinosaurs-section h2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 30px;
+  font-size: 2rem;
+}
+
+.dinosaur-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.dinosaur-item {
+  background: white;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 20px;
+  transition: all 0.3s ease;
+}
+
+.dinosaur-item:hover {
+  border-color: #667eea;
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.15);
+  transform: translateY(-3px);
+}
+
+.dinosaur-item h3 {
+  color: #667eea;
+  margin-top: 0;
+  font-size: 1.5rem;
+  border-bottom: 2px solid #667eea;
+  padding-bottom: 10px;
+}
+
+.dino-image {
+  width: 100%;
+  height: auto;
+  max-height: 250px;
+  object-fit: contain;
+  margin-bottom: 15px;
+  background: linear-gradient(135deg, #f5f7ff 0%, #f0f4ff 100%);
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.dino-stats {
+  margin: 0;
+}
+
+.dino-stats p {
+  margin: 10px 0;
+  color: #555;
+  line-height: 1.6;
+}
+
+.dino-stats strong {
+  color: #333;
+}
+
+/* Timeline */
+.timeline-section {
+  margin-bottom: 40px;
+}
+
+.timeline-section h2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 30px;
+  font-size: 2rem;
+}
+
+.timeline {
+  position: relative;
+  padding: 20px 0;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 2px;
+  height: 100%;
+  background: #667eea;
+}
+
+.timeline-event {
+  margin-bottom: 30px;
+  width: 48%;
+}
+
+.timeline-event:nth-child(odd) {
+  margin-left: 0;
+  text-align: right;
+  padding-right: 40px;
+}
+
+.timeline-event:nth-child(even) {
+  margin-left: 52%;
+  text-align: left;
+  padding-left: 40px;
+}
+
+.timeline-date {
+  font-weight: bold;
+  color: #667eea;
+  font-size: 1.1rem;
+  margin: 0 0 5px 0;
+}
+
+.timeline-desc {
+  background: #f8f9fa;
+  padding: 12px 15px;
+  border-radius: 5px;
+  color: #666;
+  margin: 0;
+  border-left: 3px solid #667eea;
+}
+
+.timeline-event:nth-child(even) .timeline-desc {
+  border-left: none;
+  border-right: 3px solid #667eea;
+}
+
+/* Extinction Section */
+.extinction-section {
+  background: #ffe6e6;
+  padding: 30px;
+  border-radius: 8px;
+  border-left: 4px solid #dc3545;
+}
+
+.extinction-section h2 {
+  color: #721c24;
+  margin-top: 0;
+}
+
+.extinction-section p {
+  color: #721c24;
+  line-height: 1.7;
+  font-size: 1.05rem;
+}
+
+.extinction-effects {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+
+.extinction-effects li {
+  padding: 10px 0 10px 25px;
+  color: #721c24;
+  position: relative;
+  font-size: 1.05rem;
+}
+
+.extinction-effects li::before {
+  content: '⚡';
+  position: absolute;
+  left: 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .page {
+    padding: 20px 10px;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .subtitle {
+    font-size: 1.1rem;
+  }
+
+  .page-header h1 {
+    font-size: 1.8rem;
+  }
+
+  .timeline::before {
+    left: 0;
+    transform: none;
+  }
+
+  .timeline-event {
+    width: 100%;
+    margin-left: 0;
+    padding-left: 40px;
+    text-align: left;
+  }
+
+  .timeline-event:nth-child(odd),
+  .timeline-event:nth-child(even) {
+    margin-left: 0;
+    padding-left: 40px;
+    padding-right: 0;
+    text-align: left;
+  }
+
+  .timeline-desc {
+    border-left: 3px solid #667eea;
+    border-right: none;
+  }
+
+  .timeline-event:nth-child(even) .timeline-desc {
+    border-right: none;
+    border-left: 3px solid #667eea;
+  }
+
+  .period-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .dinosaur-list {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,51 @@
+<svg viewBox="0 0 1200 400" xmlns="http://www.w3.org/2000/svg">
+  <!-- Eoraptor -->
+  <g id="eoraptor">
+    <ellipse cx="100" cy="250" rx="35" ry="20" fill="#8B4513"/>
+    <circle cx="140" cy="240" r="18" fill="#A0522D"/>
+    <path d="M 140 230 L 145 215" stroke="#333" stroke-width="2" fill="none"/>
+    <path d="M 155 245 L 170 250" stroke="#666" stroke-width="2" fill="none"/>
+    <path d="M 85 260 L 60 275" stroke="#666" stroke-width="2" fill="none"/>
+    <path d="M 95 260 L 85 280" stroke="#666" stroke-width="2" fill="none"/>
+    <text x="100" y="320" font-size="14" text-anchor="middle" fill="#333">Eoraptor</text>
+  </g>
+
+  <!-- Plateosaurus -->
+  <g id="plateosaurus">
+    <ellipse cx="350" cy="280" rx="80" ry="30" fill="#DAA520"/>
+    <circle cx="450" cy="260" r="25" fill="#B8860B"/>
+    <path d="M 290 300 L 270 350" stroke="#8B7500" stroke-width="8" fill="none"/>
+    <path d="M 310 300 L 305 350" stroke="#8B7500" stroke-width="8" fill="none"/>
+    <path d="M 380 300 L 385 350" stroke="#8B7500" stroke-width="8" fill="none"/>
+    <path d="M 410 300 L 425 350" stroke="#8B7500" stroke-width="8" fill="none"/>
+    <path d="M 450 260 L 460 230" stroke="#333" stroke-width="3" fill="none"/>
+    <text x="350" y="380" font-size="14" text-anchor="middle" fill="#333">Plateosaurus</text>
+  </g>
+
+  <!-- Brachiosaurus -->
+  <g id="brachiosaurus">
+    <ellipse cx="700" cy="320" rx="100" ry="35" fill="#4169E1"/>
+    <circle cx="820" cy="280" r="30" fill="#1E90FF"/>
+    <path d="M 620 320 L 580 380" stroke="#1E90FF" stroke-width="12" fill="none"/>
+    <path d="M 650 320 L 650 390" stroke="#1E90FF" stroke-width="12" fill="none"/>
+    <path d="M 760 330 L 770 390" stroke="#1E90FF" stroke-width="12" fill="none"/>
+    <path d="M 790 330 L 810 390" stroke="#1E90FF" stroke-width="12" fill="none"/>
+    <path d="M 820 280 L 830 200" stroke="#333" stroke-width="3" fill="none"/>
+    <path d="M 830 200 L 850 180" stroke="#333" stroke-width="2" fill="none"/>
+    <text x="700" y="410" font-size="14" text-anchor="middle" fill="#333">Brachiosaurus</text>
+  </g>
+
+  <!-- T-Rex -->
+  <g id="trex">
+    <ellipse cx="1050" cy="300" rx="70" ry="35" fill="#DC143C"/>
+    <circle cx="1120" cy="270" r="28" fill="#FF1744"/>
+    <path d="M 1120 270 L 1135 250" stroke="#333" stroke-width="3" fill="none"/>
+    <circle cx="1140" cy="240" r="4" fill="#000"/>
+    <path d="M 1010 320 L 970 380" stroke="#8B0000" stroke-width="10" fill="none"/>
+    <path d="M 1050 320 L 1060 390" stroke="#8B0000" stroke-width="10" fill="none"/>
+    <path d="M 1090 320 L 1110 390" stroke="#8B0000" stroke-width="10" fill="none"/>
+    <path d="M 1050 280 L 1030 250" stroke="#8B0000" stroke-width="5" fill="none"/>
+    <path d="M 1055 280 L 1040 250" stroke="#8B0000" stroke-width="5" fill="none"/>
+    <text x="1050" y="410" font-size="14" text-anchor="middle" fill="#333">T-Rex</text>
+  </g>
+</svg>
